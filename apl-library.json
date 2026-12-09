@@ -1,20 +1,20 @@
 {
-  "name": "clangd_tidy",
-  "package": "clangd-tidy",
-  "version": "1.0.0",
-  "title": "مكتبة clangd_tidy — مكتبة clangd_tidy للغة APL للغة APL",
-  "description": "مكتبة clangd_tidy للغة APL. كلمات عربية للغة APL تلف حزمة clangd_tidy.",
-  "entry": "clangd_tidy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "clangd-tidy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "clangd_tidy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-clangd_tidy"
+ "name": "clangd_tidy",
+ "package": "clangd-tidy",
+ "version": "1.0.0",
+ "title": "مكتبة clangd_tidy للغة APL",
+ "description": "مكتبة clangd_tidy للغة APL. كلمات عربية للغة APL تلف حزمة clangd_tidy.",
+ "entry": "clangd_tidy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "clangd-tidy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "clangd_tidy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-clangd_tidy"
 }
